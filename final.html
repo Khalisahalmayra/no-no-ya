@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>pesan bot untuk arga</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: #fef6f8;
+      background-image: repeating-linear-gradient(
+        to bottom,
+        #fff5f8 0px,
+        #fff5f8 24px,
+        #c8d5ff 25px
+      );
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      background-color: #fff;
+      padding: 40px 30px;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      max-width: 700px;
+      width: 85%;
+      text-align: center;
+      animation: fadeIn 1.2s ease;
+    }
+
+    h1 {
+      color: rgb(55, 55, 134);
+      margin-bottom: 1.5rem;
+      font-size: 1.8rem;
+    }
+
+    .typing {
+      font-size: 1.1rem;
+      color: #333;
+      white-space: pre-wrap;
+      text-align: left;
+      line-height: 1.7;
+      min-height: 160px;
+      letter-spacing: 0.5px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+
+    button {
+      margin-top: 30px;
+      background-color: navy;
+      color: white;
+      border: none;
+      padding: 12px 26px;
+      border-radius: 8px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: black;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <!-- Lagu About You - The 1975 -->
+  <audio autoplay loop>
+    <source src="assets/about you.m4a" type="audio/mpeg">
+  </audio>
+
+  <div class="container">
+    <h1>happy birthday BEST FRIEND!</h1>
+
+    <div class="typing" id="typing"></div>
+
+
+  <script>
+    const text = `hi
+
+it's your spacial day ya! wish u all the best den hihi ><
+selamat bertumbuh BESARR, DAN MENJADI PERIBADI YANG LEBIH BAIK !
+panjang umur sehat selalu yaa, karna gua ingin berteman sama orang yang sehat, supaya bisa lebih lama temenannya.
+
+sedikit pesan singkat dari aku. 
+gua senang sekali bisa berteman sama lu sampe sekarang,
+menurut gua suatu ke bangga aja punya temen kaya lu. 
+terimakasih udah menjadi teman gua ya, semoga kita bisa bersama terus. 
+ayden jangan lupa untuk selalu bahagia ya. kamu sangat amat berhak untuk bahagia ! sama ini, 
+jangan lupa untuk selalu bersyukur ayden, terimakasih sudah jadi orang yang keren, lu sudah sampai di titik
+yang sangat amat keren, jangan lupa untuk self reward, dan ucapkan terimakasi kediri sendiri oce?
+semoga lu bisa selalu keren dehhh !
+
+jangan sungkan sama gua ya, kita berteman kan harus saling membantu gasi? 
+jadi apapun itu tolong repotin gua aja, selagi gua bisa akan gua bantu terus!
+gua siap mendengarkan keluh kesah lu ya ! kalo lu lagi kenapa kenapa tolong inget gua, mau itu sedih atau senang
+boleh cerita kok sama gua, gua siap mendengarkan atau sedikit mengasih kata kata jelek, gua juga siap untuk menghibur lu kalo lagi sedih
+siap jadi badut keren. 
+
+EUMMM INTINYA TETAP BAHAGIA KARNA BAHAGIA NOMOR DUA UANG NOMOR SATU
+
+semogaaa di umur sekarang kamu makin jaya jaya jaya ! tepuk pramuka !
+doa sendiri yeu aku aminkan dari depok 
+
+salam info depok`;
+
+    const typingElement = document.getElementById("typing");
+    let index = 0;
+
+    function typeEffect() {
+      if (index < text.length) {
+        typingElement.textContent += text.charAt(index);
+        index++;
+        setTimeout(typeEffect, 95); // kecepatan ketik
+      }
+    }
+
+    window.onload = typeEffect;
+  </script>
+</body>
+</html>
